@@ -33,3 +33,9 @@ name = CAPTCHA Security tests
 description = Testing of the protection against CAPTCHA attacks.
 group = CAPTCHA
 file = captcha.test
+
+[CaptchaSessionReplayTestCase]
+name = CAPTCHA session replay protection
+description = Testing that solved CAPTCHA sessions cannot be replayed to skip the challenge.
+group = CAPTCHA
+file = captcha_session_replay.test

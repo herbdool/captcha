@@ -4,9 +4,6 @@ package = "Spam control"
 backdrop = 1.x
 type = module
 configure = admin/config/people/captcha
-
-files[] = captcha.module
-files[] = captcha.inc
-files[] = captcha.admin.inc
-files[] = captcha.install
-files[] = captcha.test
+tags[] = Spam
+tags[] = Anti-spam
+tags[] = bots
